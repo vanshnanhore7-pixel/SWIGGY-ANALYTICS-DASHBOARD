@@ -82,7 +82,7 @@ By transforming raw data into interactive visualizations, the dashboard helps st
 
 ## 📷 Dashboard Preview
 
-![Swiggy Analytics Dashboard]:- https://github.com/vanshnanhore7-pixel/SWIGGY-ANALYTICS-DASHBOARD/blob/main/Screenshot%20SWIGGY%20ANALYTICS%20DASHB
+[Swiggy Analytics Dashboard]:- (https://github.com/vanshnanhore7-pixel/SWIGGY-ANALYTICS-DASHBOARD/blob/main/Screenshot%20SWIGGY%20ANALYTICS%20DASHBOARD.png)
 
 ---
 
