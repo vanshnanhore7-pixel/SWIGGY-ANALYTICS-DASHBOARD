@@ -80,12 +80,6 @@ By transforming raw data into interactive visualizations, the dashboard helps st
 
 ---
 
-## 📷 Dashboard Preview
-
-[Swiggy Analytics Dashboard]:- (https://github.com/vanshnanhore7-pixel/SWIGGY-ANALYTICS-DASHBOARD/blob/main/Screenshot%20SWIGGY%20ANALYTICS%20DASHBOARD.png)
-
----
-
 ## 🎯 Project Outcome
 
 This project demonstrates my ability to design and develop an interactive Business Intelligence dashboard using Power BI. Through advanced data modeling, DAX calculations, and visualization techniques, I transformed raw food delivery data into meaningful business insights that can support strategic decision-making.
@@ -101,3 +95,9 @@ Aspiring Data Scientist | Data Analyst
 **Skills:** Python • MySQL • Power BI • Excel • Machine Learning
 
 ⭐ If you found this project useful, consider giving it a star! 
+
+
+## 📷 Dashboard Preview
+
+[Swiggy Analytics Dashboard]:- (https://github.com/vanshnanhore7-pixel/SWIGGY-ANALYTICS-DASHBOARD/blob/main/Screenshot%20SWIGGY%20ANALYTICS%20DASHBOARD.png)
+
